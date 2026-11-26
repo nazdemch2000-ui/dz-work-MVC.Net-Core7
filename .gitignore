@@ -53,3 +53,6 @@ $RECYCLE.BIN/
 *.tmp
 *.bak
 *.cache
+
+# ---- Tests (не публікуємо в репозиторій) ----
+GameStore.Tests/
